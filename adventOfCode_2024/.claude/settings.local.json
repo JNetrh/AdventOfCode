@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat:*)",
+      "Bash(mkdir -p ~/git/AdventOfCode)",
+      "Bash(cp -r ~/git/adventOfCode_2022 ~/git/adventOfCode_2023 ~/git/adventOfCode_2024 ~/git/AdventOfCode/)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

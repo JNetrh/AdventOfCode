@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendar 2026</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        .calendar-container {
+            page-break-after: always;
+            margin-bottom: 40px;
+        }
+
+        .calendar {
+            width: 205mm;
+            height: 297mm;
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 3px;
+            padding: 3px;
+            box-sizing: border-box;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        .calendar.q1 {
+            background-color: #7ed957;
+        }
+
+        .calendar.q2 {
+            background-color: #ff5757;
+        }
+
+        .calendar.q3 {
+            background-color: #ffbd59;
+        }
+
+        .calendar.q4 {
+            background-color: #5170ff;
+        }
+
+        .cell {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+            box-sizing: border-box;
+            background-color: white;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        .cell.empty {
+            background-color: #f9f9f9;
+        }
+
+        .day-number {
+    font-size: 8mm;
+    font-weight: bold;
+    margin-bottom: 10px;
+        }
+
+        .name {
+    font-size: 2.7mm;
+    text-align: center;
+    color: #333;
+        }
+
+        @media print {
+            .calendar-container {
+                page-break-after: always;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- January 2026 (Thursday start) -->
+    <div class="calendar-container">
+        <div class="calendar q1">
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell"><div class="day-number">1</div><div class="name">Nový rok</div></div>
+            <div class="cell"><div class="day-number">2</div><div class="name">Karina (Karin, Karína)</div></div>
+            <div class="cell"><div class="day-number">3</div><div class="name">Radomil, Radmila</div></div>
+            <div class="cell"><div class="day-number">4</div><div class="name">Diana</div></div>
+            <div class="cell"><div class="day-number">5</div><div class="name">Dalimil</div></div>
+            <div class="cell"><div class="day-number">6</div><div class="name">Kašpar, Melichar, Baltazar</div></div>
+            <div class="cell"><div class="day-number">7</div><div class="name">Vilma</div></div>
+            <div class="cell"><div class="day-number">8</div><div class="name">Čestmír</div></div>
+            <div class="cell"><div class="day-number">9</div><div class="name">Vladan</div></div>
+            <div class="cell"><div class="day-number">10</div><div class="name">Břetislav</div></div>
+            <div class="cell"><div class="day-number">11</div><div class="name">Bohdana</div></div>
+            <div class="cell"><div class="day-number">12</div><div class="name">Pravoslav</div></div>
+            <div class="cell"><div class="day-number">13</div><div class="name">Edita</div></div>
+            <div class="cell"><div class="day-number">14</div><div class="name">Radovan</div></div>
+            <div class="cell"><div class="day-number">15</div><div class="name">Alice</div></div>
+            <div class="cell"><div class="day-number">16</div><div class="name">Ctirad</div></div>
+            <div class="cell"><div class="day-number">17</div><div class="name">Drahoslav</div></div>
+            <div class="cell"><div class="day-number">18</div><div class="name">Vladislav, Vladislava</div></div>
+            <div class="cell"><div class="day-number">19</div><div class="name">Doubravka</div></div>
+            <div class="cell"><div class="day-number">20</div><div class="name">Ilona, Sebastian</div></div>
+            <div class="cell"><div class="day-number">21</div><div class="name">Běla</div></div>
+            <div class="cell"><div class="day-number">22</div><div class="name">Slavomír, Slavomíra</div></div>
+            <div class="cell"><div class="day-number">23</div><div class="name">Zdeněk</div></div>
+            <div class="cell"><div class="day-number">24</div><div class="name">Milena</div></div>
+            <div class="cell"><div class="day-number">25</div><div class="name">Miloš</div></div>
+            <div class="cell"><div class="day-number">26</div><div class="name">Zora</div></div>
+            <div class="cell"><div class="day-number">27</div><div class="name">Ingrid</div></div>
+            <div class="cell"><div class="day-number">28</div><div class="name">Otýlie</div></div>
+            <div class="cell"><div class="day-number">29</div><div class="name">Zdislava</div></div>
+            <div class="cell"><div class="day-number">30</div><div class="name">Robin</div></div>
+            <div class="cell"><div class="day-number">31</div><div class="name">Marika</div></div>
+            <div class="cell empty"></div>
+        </div>
+    </div>
+
+    <!-- February 2026 (Sunday start) -->
+    <div class="calendar-container">
+        <div class="calendar q1">
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell"><div class="day-number">1</div><div class="name">Hynek</div></div>
+            <div class="cell"><div class="day-number">2</div><div class="name">Nela</div></div>
+            <div class="cell"><div class="day-number">3</div><div class="name">Blažej</div></div>
+            <div class="cell"><div class="day-number">4</div><div class="name">Jarmila</div></div>
+            <div class="cell"><div class="day-number">5</div><div class="name">Dobromila</div></div>
+            <div class="cell"><div class="day-number">6</div><div class="name">Vanda</div></div>
+            <div class="cell"><div class="day-number">7</div><div class="name">Veronika</div></div>
+            <div class="cell"><div class="day-number">8</div><div class="name">Milada</div></div>
+            <div class="cell"><div class="day-number">9</div><div class="name">Apolena</div></div>
+            <div class="cell"><div class="day-number">10</div><div class="name">Mojmír</div></div>
+            <div class="cell"><div class="day-number">11</div><div class="name">Božena</div></div>
+            <div class="cell"><div class="day-number">12</div><div class="name">Slavěna</div></div>
+            <div class="cell"><div class="day-number">13</div><div class="name">Věnceslav, Věnceslava</div></div>
+            <div class="cell"><div class="day-number">14</div><div class="name">Valentýna, Valentýn</div></div>
+            <div class="cell"><div class="day-number">15</div><div class="name">Jiřina</div></div>
+            <div class="cell"><div class="day-number">16</div><div class="name">Ljuba</div></div>
+            <div class="cell"><div class="day-number">17</div><div class="name">Miloslava</div></div>
+            <div class="cell"><div class="day-number">18</div><div class="name">Gizela</div></div>
+            <div class="cell"><div class="day-number">19</div><div class="name">Patrik</div></div>
+            <div class="cell"><div class="day-number">20</div><div class="name">Oldřich</div></div>
+            <div class="cell"><div class="day-number">21</div><div class="name">Eleonora, Lenka</div></div>
+            <div class="cell"><div class="day-number">22</div><div class="name">Petr</div></div>
+            <div class="cell"><div class="day-number">23</div><div class="name">Svatopluk</div></div>
+            <div class="cell"><div class="day-number">24</div><div class="name">Matěj, Matyáš</div></div>
+            <div class="cell"><div class="day-number">25</div><div class="name">Liliana</div></div>
+            <div class="cell"><div class="day-number">26</div><div class="name">Dorota</div></div>
+            <div class="cell"><div class="day-number">27</div><div class="name">Alexandr</div></div>
+            <div class="cell"><div class="day-number">28</div><div class="name">Lumír</div></div>
+            <div class="cell empty"></div>
+        </div>
+    </div>
+
+    <!-- March 2026 (Sunday start) -->
+    <div class="calendar-container">
+        <div class="calendar q1">
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell"><div class="day-number">1</div><div class="name">Bedřiška, Bedřich</div></div>
+            <div class="cell"><div class="day-number">2</div><div class="name">Anežka</div></div>
+            <div class="cell"><div class="day-number">3</div><div class="name">Kamil</div></div>
+            <div class="cell"><div class="day-number">4</div><div class="name">Stela</div></div>
+            <div class="cell"><div class="day-number">5</div><div class="name">Kazimír</div></div>
+            <div class="cell"><div class="day-number">6</div><div class="name">Miroslav</div></div>
+            <div class="cell"><div class="day-number">7</div><div class="name">Tomáš</div></div>
+            <div class="cell"><div class="day-number">8</div><div class="name">Gabriela, Zoltán</div></div>
+            <div class="cell"><div class="day-number">9</div><div class="name">Františka</div></div>
+            <div class="cell"><div class="day-number">10</div><div class="name">Viktorie</div></div>
+            <div class="cell"><div class="day-number">11</div><div class="name">Anděla</div></div>
+            <div class="cell"><div class="day-number">12</div><div class="name">Řehoř</div></div>
+            <div class="cell"><div class="day-number">13</div><div class="name">Růžena, Rozálie</div></div>
+            <div class="cell"><div class="day-number">14</div><div class="name">Rút, Matylda</div></div>
+            <div class="cell"><div class="day-number">15</div><div class="name">Ida</div></div>
+            <div class="cell"><div class="day-number">16</div><div class="name">Herbert, Elena</div></div>
+            <div class="cell"><div class="day-number">17</div><div class="name">Vlastimila, Vlastimil</div></div>
+            <div class="cell"><div class="day-number">18</div><div class="name">Eduard</div></div>
+            <div class="cell"><div class="day-number">19</div><div class="name">Josefa, Josef</div></div>
+            <div class="cell"><div class="day-number">20</div><div class="name">Světlana</div></div>
+            <div class="cell"><div class="day-number">21</div><div class="name">Radek</div></div>
+            <div class="cell"><div class="day-number">22</div><div class="name">Leona</div></div>
+            <div class="cell"><div class="day-number">23</div><div class="name">Ivona</div></div>
+            <div class="cell"><div class="day-number">24</div><div class="name">Gabriel</div></div>
+            <div class="cell"><div class="day-number">25</div><div class="name">Marián</div></div>
+            <div class="cell"><div class="day-number">26</div><div class="name">Emanuel</div></div>
+            <div class="cell"><div class="day-number">27</div><div class="name">Dita</div></div>
+            <div class="cell"><div class="day-number">28</div><div class="name">Soňa</div></div>
+            <div class="cell"><div class="day-number">29</div><div class="name">Taťána</div></div>
+            <div class="cell"><div class="day-number">30</div><div class="name">Arnošt</div></div>
+            <div class="cell"><div class="day-number">31</div><div class="name">Kvido</div></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+        </div>
+    </div>
+
+    <!-- April 2026 (Wednesday start) -->
+    <div class="calendar-container">
+        <div class="calendar q2">
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell"><div class="day-number">1</div><div class="name">Hugo</div></div>
+            <div class="cell"><div class="day-number">2</div><div class="name">Erika</div></div>
+            <div class="cell"><div class="day-number">3</div><div class="name">Richard</div></div>
+            <div class="cell"><div class="day-number">4</div><div class="name">Ivana</div></div>
+            <div class="cell"><div class="day-number">5</div><div class="name">Miroslava</div></div>
+            <div class="cell"><div class="day-number">6</div><div class="name">Venuše, Vendula</div></div>
+            <div class="cell"><div class="day-number">7</div><div class="name">Heřman, Hermína</div></div>
+            <div class="cell"><div class="day-number">8</div><div class="name">Ema</div></div>
+            <div class="cell"><div class="day-number">9</div><div class="name">Dušan</div></div>
+            <div class="cell"><div class="day-number">10</div><div class="name">Darja</div></div>
+            <div class="cell"><div class="day-number">11</div><div class="name">Izabela</div></div>
+            <div class="cell"><div class="day-number">12</div><div class="name">Julius</div></div>
+            <div class="cell"><div class="day-number">13</div><div class="name">Aleš</div></div>
+            <div class="cell"><div class="day-number">14</div><div class="name">Vincenc</div></div>
+            <div class="cell"><div class="day-number">15</div><div class="name">Anastázie</div></div>
+            <div class="cell"><div class="day-number">16</div><div class="name">Irena</div></div>
+            <div class="cell"><div class="day-number">17</div><div class="name">Rudolf</div></div>
+            <div class="cell"><div class="day-number">18</div><div class="name">Valérie</div></div>
+            <div class="cell"><div class="day-number">19</div><div class="name">Rostislav, Rostislava</div></div>
+            <div class="cell"><div class="day-number">20</div><div class="name">Marcela</div></div>
+            <div class="cell"><div class="day-number">21</div><div class="name">Alexandra</div></div>
+            <div class="cell"><div class="day-number">22</div><div class="name">Evženie</div></div>
+            <div class="cell"><div class="day-number">23</div><div class="name">Vojtěch</div></div>
+            <div class="cell"><div class="day-number">24</div><div class="name">Jiří</div></div>
+            <div class="cell"><div class="day-number">25</div><div class="name">Marek</div></div>
+            <div class="cell"><div class="day-number">26</div><div class="name">Oto</div></div>
+            <div class="cell"><div class="day-number">27</div><div class="name">Jaroslav</div></div>
+            <div class="cell"><div class="day-number">28</div><div class="name">Vlastislav</div></div>
+            <div class="cell"><div class="day-number">29</div><div class="name">Robert</div></div>
+            <div class="cell"><div class="day-number">30</div><div class="name">Blahoslav</div></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+        </div>
+    </div>
+
+    <!-- May 2026 (Friday start) -->
+    <div class="calendar-container">
+        <div class="calendar q2">
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell"><div class="day-number">1</div><div class="name"></div></div>
+            <div class="cell"><div class="day-number">2</div><div class="name">Zikmund</div></div>
+            <div class="cell"><div class="day-number">3</div><div class="name">Alexej, Alex</div></div>
+            <div class="cell"><div class="day-number">4</div><div class="name">Květoslav</div></div>
+            <div class="cell"><div class="day-number">5</div><div class="name">Klaudie</div></div>
+            <div class="cell"><div class="day-number">6</div><div class="name">Radoslav</div></div>
+            <div class="cell"><div class="day-number">7</div><div class="name">Stanislav</div></div>
+            <div class="cell"><div class="day-number">8</div><div class="name">Den vítězství</div></div>
+            <div class="cell"><div class="day-number">9</div><div class="name">Ctibor</div></div>
+            <div class="cell"><div class="day-number">10</div><div class="name">Blažena</div></div>
+            <div class="cell"><div class="day-number">11</div><div class="name">Svatava</div></div>
+            <div class="cell"><div class="day-number">12</div><div class="name">Pankrác</div></div>
+            <div class="cell"><div class="day-number">13</div><div class="name">Servác</div></div>
+            <div class="cell"><div class="day-number">14</div><div class="name">Bonifác</div></div>
+            <div class="cell"><div class="day-number">15</div><div class="name">Žofie</div></div>
+            <div class="cell"><div class="day-number">16</div><div class="name">Přemysl</div></div>
+            <div class="cell"><div class="day-number">17</div><div class="name">Aneta</div></div>
+            <div class="cell"><div class="day-number">18</div><div class="name">Nataša</div></div>
+            <div class="cell"><div class="day-number">19</div><div class="name">Ivo</div></div>
+            <div class="cell"><div class="day-number">20</div><div class="name">Zbyšek</div></div>
+            <div class="cell"><div class="day-number">21</div><div class="name">Monika</div></div>
+            <div class="cell"><div class="day-number">22</div><div class="name">Emil</div></div>
+            <div class="cell"><div class="day-number">23</div><div class="name">Vláďa, Vladimír</div></div>
+            <div class="cell"><div class="day-number">24</div><div class="name">Jana</div></div>
+            <div class="cell"><div class="day-number">25</div><div class="name">Viola</div></div>
+            <div class="cell"><div class="day-number">26</div><div class="name">Filip</div></div>
+            <div class="cell"><div class="day-number">27</div><div class="name">Valdemar</div></div>
+            <div class="cell"><div class="day-number">28</div><div class="name">Vilém</div></div>
+            <div class="cell"><div class="day-number">29</div><div class="name">Maxmilián</div></div>
+            <div class="cell"><div class="day-number">30</div><div class="name">Ferdinand</div></div>
+            <div class="cell"><div class="day-number">31</div><div class="name">Kamila</div></div>
+        </div>
+    </div>
+
+    <!-- June 2026 (Monday start) -->
+    <div class="calendar-container">
+        <div class="calendar q2">
+            <div class="cell"><div class="day-number">1</div><div class="name">Laura</div></div>
+            <div class="cell"><div class="day-number">2</div><div class="name">Jarmil</div></div>
+            <div class="cell"><div class="day-number">3</div><div class="name">Tamara</div></div>
+            <div class="cell"><div class="day-number">4</div><div class="name">Dalibor</div></div>
+            <div class="cell"><div class="day-number">5</div><div class="name">Dobroslav</div></div>
+            <div class="cell"><div class="day-number">6</div><div class="name">Norbert</div></div>
+            <div class="cell"><div class="day-number">7</div><div class="name">Iveta</div></div>
+            <div class="cell"><div class="day-number">8</div><div class="name">Medard</div></div>
+            <div class="cell"><div class="day-number">9</div><div class="name">Stanislava</div></div>
+            <div class="cell"><div class="day-number">10</div><div class="name">Otta</div></div>
+            <div class="cell"><div class="day-number">11</div><div class="name">Bruno</div></div>
+            <div class="cell"><div class="day-number">12</div><div class="name">Antonie</div></div>
+            <div class="cell"><div class="day-number">13</div><div class="name">Antonín</div></div>
+            <div class="cell"><div class="day-number">14</div><div class="name">Roland</div></div>
+            <div class="cell"><div class="day-number">15</div><div class="name">Vít</div></div>
+            <div class="cell"><div class="day-number">16</div><div class="name">Zbyněk</div></div>
+            <div class="cell"><div class="day-number">17</div><div class="name">Adolf</div></div>
+            <div class="cell"><div class="day-number">18</div><div class="name">Milan</div></div>
+            <div class="cell"><div class="day-number">19</div><div class="name">Leoš</div></div>
+            <div class="cell"><div class="day-number">20</div><div class="name">Květa</div></div>
+            <div class="cell"><div class="day-number">21</div><div class="name">Alois</div></div>
+            <div class="cell"><div class="day-number">22</div><div class="name">Pavla</div></div>
+            <div class="cell"><div class="day-number">23</div><div class="name">Zdeňka</div></div>
+            <div class="cell"><div class="day-number">24</div><div class="name">Jan</div></div>
+            <div class="cell"><div class="day-number">25</div><div class="name">Ivan</div></div>
+            <div class="cell"><div class="day-number">26</div><div class="name">Adriana</div></div>
+            <div class="cell"><div class="day-number">27</div><div class="name">Ladislav</div></div>
+            <div class="cell"><div class="day-number">28</div><div class="name">Lubomír</div></div>
+            <div class="cell"><div class="day-number">29</div><div class="name">Pavel, Petr</div></div>
+            <div class="cell"><div class="day-number">30</div><div class="name">Šárka</div></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+        </div>
+    </div>
+
+    <!-- July 2026 (Wednesday start) -->
+    <div class="calendar-container">
+        <div class="calendar q3">
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell"><div class="day-number">1</div><div class="name">Jaroslava</div></div>
+            <div class="cell"><div class="day-number">2</div><div class="name">Patricie</div></div>
+            <div class="cell"><div class="day-number">3</div><div class="name">Radomír, Radomíra</div></div>
+            <div class="cell"><div class="day-number">4</div><div class="name">Prokop</div></div>
+            <div class="cell"><div class="day-number">5</div><div class="name">Metoděj, Cyril</div></div>
+            <div class="cell"><div class="day-number">6</div><div class="name">Jan Hus</div></div>
+            <div class="cell"><div class="day-number">7</div><div class="name">Bohuslava</div></div>
+            <div class="cell"><div class="day-number">8</div><div class="name">Nora</div></div>
+            <div class="cell"><div class="day-number">9</div><div class="name">Drahuše</div></div>
+            <div class="cell"><div class="day-number">10</div><div class="name">Libuše, Amálie</div></div>
+            <div class="cell"><div class="day-number">11</div><div class="name">Olga</div></div>
+            <div class="cell"><div class="day-number">12</div><div class="name">Bořek</div></div>
+            <div class="cell"><div class="day-number">13</div><div class="name">Markéta</div></div>
+            <div class="cell"><div class="day-number">14</div><div class="name">Karla, Karolína</div></div>
+            <div class="cell"><div class="day-number">15</div><div class="name">Jindřich</div></div>
+            <div class="cell"><div class="day-number">16</div><div class="name">Luboš</div></div>
+            <div class="cell"><div class="day-number">17</div><div class="name">Martina</div></div>
+            <div class="cell"><div class="day-number">18</div><div class="name">Drahomír, Drahomíra</div></div>
+            <div class="cell"><div class="day-number">19</div><div class="name">Čeněk</div></div>
+            <div class="cell"><div class="day-number">20</div><div class="name">Ilja</div></div>
+            <div class="cell"><div class="day-number">21</div><div class="name">Vítězslav</div></div>
+            <div class="cell"><div class="day-number">22</div><div class="name">Magdaléna</div></div>
+            <div class="cell"><div class="day-number">23</div><div class="name">Libor</div></div>
+            <div class="cell"><div class="day-number">24</div><div class="name">Kristýna</div></div>
+            <div class="cell"><div class="day-number">25</div><div class="name">Jakub</div></div>
+            <div class="cell"><div class="day-number">26</div><div class="name">Anna</div></div>
+            <div class="cell"><div class="day-number">27</div><div class="name">Věroslav</div></div>
+            <div class="cell"><div class="day-number">28</div><div class="name">Viktor</div></div>
+            <div class="cell"><div class="day-number">29</div><div class="name">Marta</div></div>
+            <div class="cell"><div class="day-number">30</div><div class="name">Bořivoj</div></div>
+            <div class="cell"><div class="day-number">31</div><div class="name">Ignác</div></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+        </div>
+    </div>
+
+    <!-- August 2026 (Saturday start) -->
+    <div class="calendar-container">
+        <div class="calendar q3">
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell"><div class="day-number">1</div><div class="name">Oskar</div></div>
+            <div class="cell"><div class="day-number">2</div><div class="name">Gustav</div></div>
+            <div class="cell"><div class="day-number">3</div><div class="name">Miluše</div></div>
+            <div class="cell"><div class="day-number">4</div><div class="name">Dominik</div></div>
+            <div class="cell"><div class="day-number">5</div><div class="name">Kristián</div></div>
+            <div class="cell"><div class="day-number">6</div><div class="name">Oldřiška</div></div>
+            <div class="cell"><div class="day-number">7</div><div class="name">Lada</div></div>
+            <div class="cell"><div class="day-number">8</div><div class="name">Soběslav</div></div>
+            <div class="cell"><div class="day-number">9</div><div class="name">Roman</div></div>
+            <div class="cell"><div class="day-number">10</div><div class="name">Vavřinec</div></div>
+            <div class="cell"><div class="day-number">11</div><div class="name">Zuzana</div></div>
+            <div class="cell"><div class="day-number">12</div><div class="name">Klára</div></div>
+            <div class="cell"><div class="day-number">13</div><div class="name">Alena</div></div>
+            <div class="cell"><div class="day-number">14</div><div class="name">Alan</div></div>
+            <div class="cell"><div class="day-number">15</div><div class="name">Hana</div></div>
+            <div class="cell"><div class="day-number">16</div><div class="name">Jáchym</div></div>
+            <div class="cell"><div class="day-number">17</div><div class="name">Petra</div></div>
+            <div class="cell"><div class="day-number">18</div><div class="name">Helena</div></div>
+            <div class="cell"><div class="day-number">19</div><div class="name">Ludvík</div></div>
+            <div class="cell"><div class="day-number">20</div><div class="name">Bernard</div></div>
+            <div class="cell"><div class="day-number">21</div><div class="name">Johana</div></div>
+            <div class="cell"><div class="day-number">22</div><div class="name">Bohuslav</div></div>
+            <div class="cell"><div class="day-number">23</div><div class="name">Sandra</div></div>
+            <div class="cell"><div class="day-number">24</div><div class="name">Bartoloměj</div></div>
+            <div class="cell"><div class="day-number">25</div><div class="name">Radim</div></div>
+            <div class="cell"><div class="day-number">26</div><div class="name">Luděk</div></div>
+            <div class="cell"><div class="day-number">27</div><div class="name">Otakar</div></div>
+            <div class="cell"><div class="day-number">28</div><div class="name">Augustýn</div></div>
+            <div class="cell"><div class="day-number">29</div><div class="name">Evelína</div></div>
+            <div class="cell"><div class="day-number">30</div><div class="name">Vladěna</div></div>
+            <div class="cell"><div class="day-number">31</div><div class="name">Pavlína</div></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+        </div>
+    </div>
+
+    <!-- September 2026 (Tuesday start) -->
+    <div class="calendar-container">
+        <div class="calendar q3">
+            <div class="cell empty"></div>
+            <div class="cell"><div class="day-number">1</div><div class="name">Linda, Samuel</div></div>
+            <div class="cell"><div class="day-number">2</div><div class="name">Adéla</div></div>
+            <div class="cell"><div class="day-number">3</div><div class="name">Bronislav</div></div>
+            <div class="cell"><div class="day-number">4</div><div class="name">Jindra, Jindřiška</div></div>
+            <div class="cell"><div class="day-number">5</div><div class="name">Boris</div></div>
+            <div class="cell"><div class="day-number">6</div><div class="name">Boleslav</div></div>
+            <div class="cell"><div class="day-number">7</div><div class="name">Regína</div></div>
+            <div class="cell"><div class="day-number">8</div><div class="name">Mariana</div></div>
+            <div class="cell"><div class="day-number">9</div><div class="name">Daniela</div></div>
+            <div class="cell"><div class="day-number">10</div><div class="name">Irma</div></div>
+            <div class="cell"><div class="day-number">11</div><div class="name">Denisa, Denis</div></div>
+            <div class="cell"><div class="day-number">12</div><div class="name">Marie</div></div>
+            <div class="cell"><div class="day-number">13</div><div class="name">Lubor</div></div>
+            <div class="cell"><div class="day-number">14</div><div class="name">Radka</div></div>
+            <div class="cell"><div class="day-number">15</div><div class="name">Jolana</div></div>
+            <div class="cell"><div class="day-number">16</div><div class="name">Lidmila</div></div>
+            <div class="cell"><div class="day-number">17</div><div class="name">Naděžda</div></div>
+            <div class="cell"><div class="day-number">18</div><div class="name">Kryštof</div></div>
+            <div class="cell"><div class="day-number">19</div><div class="name">Zita</div></div>
+            <div class="cell"><div class="day-number">20</div><div class="name">Oleg</div></div>
+            <div class="cell"><div class="day-number">21</div><div class="name">Matouš</div></div>
+            <div class="cell"><div class="day-number">22</div><div class="name">Darina</div></div>
+            <div class="cell"><div class="day-number">23</div><div class="name">Berta</div></div>
+            <div class="cell"><div class="day-number">24</div><div class="name">Jaromíra, Jaromír</div></div>
+            <div class="cell"><div class="day-number">25</div><div class="name">Zlata</div></div>
+            <div class="cell"><div class="day-number">26</div><div class="name">Andrea</div></div>
+            <div class="cell"><div class="day-number">27</div><div class="name">Jonáš</div></div>
+            <div class="cell"><div class="day-number">28</div><div class="name">Václav</div></div>
+            <div class="cell"><div class="day-number">29</div><div class="name">Michal</div></div>
+            <div class="cell"><div class="day-number">30</div><div class="name">Jeroným</div></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+        </div>
+    </div>
+
+    <!-- October 2026 (Thursday start) -->
+    <div class="calendar-container">
+        <div class="calendar q4">
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell"><div class="day-number">1</div><div class="name">Igor</div></div>
+            <div class="cell"><div class="day-number">2</div><div class="name">Olívie, Oliver</div></div>
+            <div class="cell"><div class="day-number">3</div><div class="name">Bohumil</div></div>
+            <div class="cell"><div class="day-number">4</div><div class="name">František</div></div>
+            <div class="cell"><div class="day-number">5</div><div class="name">Eliška</div></div>
+            <div class="cell"><div class="day-number">6</div><div class="name">Hanuš</div></div>
+            <div class="cell"><div class="day-number">7</div><div class="name">Justýna</div></div>
+            <div class="cell"><div class="day-number">8</div><div class="name">Věra</div></div>
+            <div class="cell"><div class="day-number">9</div><div class="name">Štefan, Sára</div></div>
+            <div class="cell"><div class="day-number">10</div><div class="name">Marina</div></div>
+            <div class="cell"><div class="day-number">11</div><div class="name">Andrej</div></div>
+            <div class="cell"><div class="day-number">12</div><div class="name">Marcel</div></div>
+            <div class="cell"><div class="day-number">13</div><div class="name">Renáta</div></div>
+            <div class="cell"><div class="day-number">14</div><div class="name">Agáta</div></div>
+            <div class="cell"><div class="day-number">15</div><div class="name">Tereza</div></div>
+            <div class="cell"><div class="day-number">16</div><div class="name">Havel</div></div>
+            <div class="cell"><div class="day-number">17</div><div class="name">Hedvika</div></div>
+            <div class="cell"><div class="day-number">18</div><div class="name">Lukáš</div></div>
+            <div class="cell"><div class="day-number">19</div><div class="name">Michala, Michaela</div></div>
+            <div class="cell"><div class="day-number">20</div><div class="name">Vendelín</div></div>
+            <div class="cell"><div class="day-number">21</div><div class="name">Brigita</div></div>
+            <div class="cell"><div class="day-number">22</div><div class="name">Sabina</div></div>
+            <div class="cell"><div class="day-number">23</div><div class="name">Teodor</div></div>
+            <div class="cell"><div class="day-number">24</div><div class="name">Nina</div></div>
+            <div class="cell"><div class="day-number">25</div><div class="name">Beáta</div></div>
+            <div class="cell"><div class="day-number">26</div><div class="name">Erik, Ervín</div></div>
+            <div class="cell"><div class="day-number">27</div><div class="name">Šarlota</div></div>
+            <div class="cell"><div class="day-number">28</div><div class="name">Alfréd</div></div>
+            <div class="cell"><div class="day-number">29</div><div class="name">Sylva, Silvie</div></div>
+            <div class="cell"><div class="day-number">30</div><div class="name">Tadeáš</div></div>
+            <div class="cell"><div class="day-number">31</div><div class="name">Štepánka</div></div>
+            <div class="cell empty"></div>
+        </div>
+    </div>
+
+    <!-- November 2026 (Sunday start) -->
+    <div class="calendar-container">
+        <div class="calendar q4">
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell"><div class="day-number">1</div><div class="name">Felix</div></div>
+            <div class="cell"><div class="day-number">2</div><div class="name">Tobiáš</div></div>
+            <div class="cell"><div class="day-number">3</div><div class="name">Hubert</div></div>
+            <div class="cell"><div class="day-number">4</div><div class="name">Karel</div></div>
+            <div class="cell"><div class="day-number">5</div><div class="name">Miriam</div></div>
+            <div class="cell"><div class="day-number">6</div><div class="name">Liběna</div></div>
+            <div class="cell"><div class="day-number">7</div><div class="name">Saskie</div></div>
+            <div class="cell"><div class="day-number">8</div><div class="name">Bohumíra, Bohumír</div></div>
+            <div class="cell"><div class="day-number">9</div><div class="name">Bohdan</div></div>
+            <div class="cell"><div class="day-number">10</div><div class="name">Evžen</div></div>
+            <div class="cell"><div class="day-number">11</div><div class="name">Martin</div></div>
+            <div class="cell"><div class="day-number">12</div><div class="name">Benedikt</div></div>
+            <div class="cell"><div class="day-number">13</div><div class="name">Tibor</div></div>
+            <div class="cell"><div class="day-number">14</div><div class="name">Sáva</div></div>
+            <div class="cell"><div class="day-number">15</div><div class="name">Leopold</div></div>
+            <div class="cell"><div class="day-number">16</div><div class="name">Otmar</div></div>
+            <div class="cell"><div class="day-number">17</div><div class="name">Mahulena</div></div>
+            <div class="cell"><div class="day-number">18</div><div class="name">Romana</div></div>
+            <div class="cell"><div class="day-number">19</div><div class="name">Alžběta</div></div>
+            <div class="cell"><div class="day-number">20</div><div class="name">Nikola</div></div>
+            <div class="cell"><div class="day-number">21</div><div class="name">Albert</div></div>
+            <div class="cell"><div class="day-number">22</div><div class="name">Cecílie</div></div>
+            <div class="cell"><div class="day-number">23</div><div class="name">Klement</div></div>
+            <div class="cell"><div class="day-number">24</div><div class="name">Emílie</div></div>
+            <div class="cell"><div class="day-number">25</div><div class="name">Kateřina</div></div>
+            <div class="cell"><div class="day-number">26</div><div class="name">Artur</div></div>
+            <div class="cell"><div class="day-number">27</div><div class="name">Xenie</div></div>
+            <div class="cell"><div class="day-number">28</div><div class="name">René</div></div>
+            <div class="cell"><div class="day-number">29</div><div class="name">Zina</div></div>
+            <div class="cell"><div class="day-number">30</div><div class="name">Ondřej</div></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+        </div>
+    </div>
+
+    <!-- December 2026 (Tuesday start) -->
+    <div class="calendar-container">
+        <div class="calendar q4">
+            <div class="cell empty"></div>
+            <div class="cell"><div class="day-number">1</div><div class="name">Iva</div></div>
+            <div class="cell"><div class="day-number">2</div><div class="name">Blanka</div></div>
+            <div class="cell"><div class="day-number">3</div><div class="name">Svatoslav</div></div>
+            <div class="cell"><div class="day-number">4</div><div class="name">Barbora</div></div>
+            <div class="cell"><div class="day-number">5</div><div class="name">Jitka</div></div>
+            <div class="cell"><div class="day-number">6</div><div class="name">Mikuláš</div></div>
+            <div class="cell"><div class="day-number">7</div><div class="name">Ambrož</div></div>
+            <div class="cell"><div class="day-number">8</div><div class="name">Květoslava</div></div>
+            <div class="cell"><div class="day-number">9</div><div class="name">Vratislav</div></div>
+            <div class="cell"><div class="day-number">10</div><div class="name">Julie</div></div>
+            <div class="cell"><div class="day-number">11</div><div class="name">Dana</div></div>
+            <div class="cell"><div class="day-number">12</div><div class="name">Simona</div></div>
+            <div class="cell"><div class="day-number">13</div><div class="name">Lucie</div></div>
+            <div class="cell"><div class="day-number">14</div><div class="name">Lýdie</div></div>
+            <div class="cell"><div class="day-number">15</div><div class="name">Radana, Radan</div></div>
+            <div class="cell"><div class="day-number">16</div><div class="name">Albína</div></div>
+            <div class="cell"><div class="day-number">17</div><div class="name">Daniel</div></div>
+            <div class="cell"><div class="day-number">18</div><div class="name">Miloslav</div></div>
+            <div class="cell"><div class="day-number">19</div><div class="name">Ester</div></div>
+            <div class="cell"><div class="day-number">20</div><div class="name">Dagmar</div></div>
+            <div class="cell"><div class="day-number">21</div><div class="name">Natálie</div></div>
+            <div class="cell"><div class="day-number">22</div><div class="name">Šimon</div></div>
+            <div class="cell"><div class="day-number">23</div><div class="name">Vlasta</div></div>
+            <div class="cell"><div class="day-number">24</div><div class="name">Eva, Adam</div></div>
+            <div class="cell"><div class="day-number">25</div><div class="name">Boží hod</div></div>
+            <div class="cell"><div class="day-number">26</div><div class="name">Štěpán</div></div>
+            <div class="cell"><div class="day-number">27</div><div class="name">Žaneta</div></div>
+            <div class="cell"><div class="day-number">28</div><div class="name">Bohumila</div></div>
+            <div class="cell"><div class="day-number">29</div><div class="name">Judita</div></div>
+            <div class="cell"><div class="day-number">30</div><div class="name">David</div></div>
+            <div class="cell"><div class="day-number">31</div><div class="name">Silvestr</div></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+            <div class="cell empty"></div>
+        </div>
+    </div>
+
+</body>
+</html>
